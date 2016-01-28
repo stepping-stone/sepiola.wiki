@@ -13,4 +13,4 @@ The user documentation can be found on [the official Sepiola homepage](www.sepio
 | component:windows | Affects Sepiola (or one of the distributed tools) on Windows only and/or requires good Windows (API) know-how/best-practice |
 | component:rsync | Affects the rsync-tool distributed with Sepiola and requires specific know-how regarding rsync|
 | component:installer | Issue lies within the installer part of the Sepiola package and requires NSIS and/or cmake know-how |
-| component:server | Solving the issue changes on the server-side (API, sandbox-scripts, workflow) are required |
+| component:server | Solving the issue requires changes on the server-side (API, sandbox-scripts, workflow) |
