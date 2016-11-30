@@ -1,6 +1,6 @@
 Welcome to the Sepiola hackers wiki!
 
-The user documentation can be found on [the official Sepiola homepage](www.sepiola.org).
+The user documentation can be found on [the official Sepiola homepage](http://www.sepiola.org).
 
 # Issues
 
